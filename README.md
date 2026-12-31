@@ -6,7 +6,6 @@ My recipes in [Typst](https://typst.app), compiled to PDF.
 
 - `recipes/`: one file per recipe
 - `templates/`: shared layouts. `recipe.typ` is for general recipes, and `bake.typ` is for doughs by weight.
-- `docs/`: the image for this README
 - `output/`: compiled PDFs, not in git
 
 ## Usage
